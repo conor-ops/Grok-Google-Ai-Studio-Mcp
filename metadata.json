@@ -1,0 +1,6 @@
+{
+  "name": "Grok MCP Bridge",
+  "description": "Model Context Protocol server for xAI Grok with persistent session memory and Bearer token authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
